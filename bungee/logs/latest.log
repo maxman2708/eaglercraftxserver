@@ -1,0 +1,171 @@
+[03:07:02] [main/INFO]: Using mbed TLS based native cipher.
+[03:07:02] [main/INFO]: Using zlib based native compressor.
+[03:07:02] [main/INFO]: Enabled Waterfall version git:Waterfall-Bootstrap:1.19-R0.1-SNAPSHOT:f6069e2:513
+[03:07:02] [main/INFO]: Not on Windows, attempting to use enhanced EpollEventLoop
+[03:07:02] [main/INFO]: Epoll is working, utilising it!
+[03:07:02] [main/INFO]: Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+[03:07:02] [main/INFO]: Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+[03:07:02] [main/INFO]: Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+[03:07:02] [main/INFO]: Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+[03:07:02] [main/INFO]: Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+[03:07:02] [main/INFO]: Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+[03:07:02] [main/INFO]: Loaded plugin reconnect_yaml version git:reconnect_yaml:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:02] [main/INFO]: Loaded plugin cmd_find version git:cmd_find:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:02] [main/INFO]: Loaded plugin cmd_server version git:cmd_server:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:02] [main/INFO]: Loaded plugin cmd_alert version git:cmd_alert:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:02] [main/INFO]: Loaded plugin cmd_send version git:cmd_send:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:02] [main/INFO]: Loaded plugin cmd_list version git:cmd_list:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:02] [main/WARN]: :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+[03:07:02] [main/WARN]: :>  
+[03:07:02] [main/WARN]: :>      EAGLERCRAFTXBUNGEE WARNING:
+[03:07:02] [main/WARN]: :>  
+[03:07:02] [main/WARN]: :>  This plugin wasn't tested to be 'working'
+[03:07:02] [main/WARN]: :>  with ANY version of BungeeCord (and forks)
+[03:07:02] [main/WARN]: :>  apart from the versions listed below:
+[03:07:02] [main/WARN]: :>  
+[03:07:02] [main/WARN]: :>  - BungeeCord: 1.20-R0.3-SNAPSHOT:eda268b:1797
+[03:07:02] [main/WARN]: :>  - Waterfall: 1.20-R0.2-SNAPSHOT:92b5149:562
+[03:07:02] [main/WARN]: :>  - FlameCord: 1.1.1
+[03:07:02] [main/WARN]: :>  
+[03:07:02] [main/WARN]: :>  This is not a Bukkit/Spigot plugin!
+[03:07:02] [main/WARN]: :>  
+[03:07:02] [main/WARN]: :>  Use "-Deaglerxbungee.stfu=true" to hide
+[03:07:02] [main/WARN]: :>  
+[03:07:02] [main/WARN]: :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+[03:07:02] [main/INFO] [EaglercraftXBungee]: Loading vanilla profile: lax1dude
+[03:07:03] [Skin Download Thread #1/INFO] [EaglercraftXBungee]: Loaded vanilla profile: lax1dude
+[03:07:03] [main/INFO]: Loaded plugin EaglercraftXBungee version 1.0.10 by lax1dude
+[03:07:03] [main/WARN]: Forced host server pvp is not defined
+[03:07:03] [main/INFO]: Enabled plugin reconnect_yaml version git:reconnect_yaml:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:03] [main/INFO]: Enabled plugin cmd_find version git:cmd_find:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:03] [main/INFO]: Enabled plugin cmd_server version git:cmd_server:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:03] [main/INFO]: Enabled plugin cmd_alert version git:cmd_alert:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:03] [main/INFO]: Enabled plugin cmd_send version git:cmd_send:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:03] [main/INFO]: Enabled plugin cmd_list version git:cmd_list:1.19-R0.1-SNAPSHOT:f6069e2:513 by WaterfallMC
+[03:07:03] [main/ERROR] [EaglercraftXBungee]: Online mode is set to false! Authentication system has been disabled
+[03:07:03] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: Eaglercraft is listening on: /0.0.0.0:8081
+[03:07:03] [main/INFO] [EaglercraftXBungee]: Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+[03:07:03] [main/INFO]: Enabled plugin EaglercraftXBungee version 1.0.10 by lax1dude
+[03:07:03] [Netty Boss IO Thread #0/INFO]: Listening on /127.0.0.1:25577
+[03:07:05] [EaglerXBungee: Network Tick Tasks/INFO] [EaglercraftXBungee]: Loaded certificate: /workspaces/eaglercraftxserver/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[03:07:08] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:36678]: Connected via websocket
+[03:07:08] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:36678]: Origin header is null
+[03:07:08] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:36678]: Logged in as 'anti_furry_9'
+[03:07:08] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:36678|anti_furry_9] -> UpstreamBridge has connected
+[03:07:09] [Netty Worker IO Thread #1/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:36678] <-> ServerConnector [lobby] has connected
+[03:16:44] [Netty Worker IO Thread #2/WARN] [EaglercraftXBungee]: Server icon is not a file: /workspaces/eaglercraftxserver/bungee/server-icon.png
+[03:19:35] [Netty Worker IO Thread #1/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:19:35] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:36678|anti_furry_9] -> UpstreamBridge has disconnected
+[03:19:35] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:36678|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:19:41] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:33632]: Connected via websocket
+[03:19:41] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:33632]: Origin header is null
+[03:19:41] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:33632]: Logged in as 'anti_furry_9'
+[03:19:41] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:33632|anti_furry_9] -> UpstreamBridge has connected
+[03:19:41] [Netty Worker IO Thread #3/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:33632] <-> ServerConnector [lobby] has connected
+[03:19:46] [Netty Worker IO Thread #3/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:19:46] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:33632|anti_furry_9] -> UpstreamBridge has disconnected
+[03:19:46] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:33632|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:19:54] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:43538]: Connected via websocket
+[03:19:54] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:43538]: Origin header is null
+[03:19:54] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:43538]: Logged in as 'anti_furry_9'
+[03:19:54] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:43538|anti_furry_9] -> UpstreamBridge has connected
+[03:19:54] [Netty Worker IO Thread #0/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:43538] <-> ServerConnector [lobby] has connected
+[03:20:19] [Netty Worker IO Thread #0/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:20:19] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:43538|anti_furry_9] -> UpstreamBridge has disconnected
+[03:20:19] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:43538|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:20:24] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:51904]: Connected via websocket
+[03:20:24] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:51904]: Origin header is null
+[03:20:24] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:51904]: Logged in as 'anti_furry_9'
+[03:20:24] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:51904|anti_furry_9] -> UpstreamBridge has connected
+[03:20:24] [Netty Worker IO Thread #1/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:51904] <-> ServerConnector [lobby] has connected
+[03:23:51] [Netty Worker IO Thread #1/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:23:51] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:51904|anti_furry_9] -> UpstreamBridge has disconnected
+[03:23:51] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:51904|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:23:57] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40950]: Connected via websocket
+[03:23:57] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40950]: Origin header is null
+[03:23:57] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40950]: Logged in as 'anti_furry_9'
+[03:23:57] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:40950|anti_furry_9] -> UpstreamBridge has connected
+[03:23:57] [Netty Worker IO Thread #2/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:40950] <-> ServerConnector [lobby] has connected
+[03:24:41] [Netty Worker IO Thread #2/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:24:41] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:40950|anti_furry_9] -> UpstreamBridge has disconnected
+[03:24:41] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:40950|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:24:47] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:58574]: Connected via websocket
+[03:24:47] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:58574]: Origin header is null
+[03:24:47] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:58574]: Logged in as 'anti_furry_9'
+[03:24:47] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:58574|anti_furry_9] -> UpstreamBridge has connected
+[03:24:47] [Netty Worker IO Thread #3/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:58574] <-> ServerConnector [lobby] has connected
+[03:25:11] [Netty Worker IO Thread #3/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:25:11] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:58574|anti_furry_9] -> UpstreamBridge has disconnected
+[03:25:11] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:58574|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:25:16] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47366]: Connected via websocket
+[03:25:16] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47366]: Origin header is null
+[03:25:16] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47366]: Logged in as 'anti_furry_9'
+[03:25:16] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:47366|anti_furry_9] -> UpstreamBridge has connected
+[03:25:16] [Netty Worker IO Thread #0/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:47366] <-> ServerConnector [lobby] has connected
+[03:25:20] [Netty Worker IO Thread #0/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:25:20] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:47366|anti_furry_9] -> UpstreamBridge has disconnected
+[03:25:20] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:47366|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:25:26] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:59224]: Connected via websocket
+[03:25:26] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:59224]: Origin header is null
+[03:25:26] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:59224]: Logged in as 'anti_furry_9'
+[03:25:26] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:59224|anti_furry_9] -> UpstreamBridge has connected
+[03:25:26] [Netty Worker IO Thread #1/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:59224] <-> ServerConnector [lobby] has connected
+[03:25:31] [Netty Worker IO Thread #1/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:25:31] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:59224|anti_furry_9] -> UpstreamBridge has disconnected
+[03:25:31] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:59224|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:25:35] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:44088]: Connected via websocket
+[03:25:35] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:44088]: Origin header is null
+[03:25:35] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:44088]: Logged in as 'anti_furry_9'
+[03:25:35] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:44088|anti_furry_9] -> UpstreamBridge has connected
+[03:25:35] [Netty Worker IO Thread #2/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:44088] <-> ServerConnector [lobby] has connected
+[03:26:42] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:44088|anti_furry_9] -> UpstreamBridge has disconnected
+[03:26:42] [Netty Worker IO Thread #2/INFO]: [anti_furry_9] disconnected with: Proxy lost connection to server.
+[03:26:42] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:44088|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:27:31] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47710]: Connected via websocket
+[03:27:31] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47710]: Origin header is null
+[03:27:31] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47710]: Logged in as 'anti_furry_9'
+[03:27:31] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:47710|anti_furry_9] -> UpstreamBridge has connected
+[03:27:31] [Netty Worker IO Thread #0/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:47710] <-> ServerConnector [lobby] has connected
+[03:31:02] [Netty Worker IO Thread #0/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:31:02] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:47710|anti_furry_9] -> UpstreamBridge has disconnected
+[03:31:02] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:47710|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:31:07] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40332]: Connected via websocket
+[03:31:07] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40332]: Origin header is null
+[03:31:08] [Netty Worker IO Thread #1/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40332]: Logged in as 'anti_furry_9'
+[03:31:08] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:40332|anti_furry_9] -> UpstreamBridge has connected
+[03:31:08] [Netty Worker IO Thread #1/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:40332] <-> ServerConnector [lobby] has connected
+[03:31:12] [Netty Worker IO Thread #1/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:31:12] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:40332|anti_furry_9] -> UpstreamBridge has disconnected
+[03:31:12] [Netty Worker IO Thread #1/INFO]: [/[0:0:0:0:0:0:0:1%0]:40332|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:31:18] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47914]: Connected via websocket
+[03:31:18] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47914]: Origin header is null
+[03:31:19] [Netty Worker IO Thread #2/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:47914]: Logged in as 'anti_furry_9'
+[03:31:19] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:47914|anti_furry_9] -> UpstreamBridge has connected
+[03:31:19] [Netty Worker IO Thread #2/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:47914] <-> ServerConnector [lobby] has connected
+[03:34:11] [Netty Worker IO Thread #2/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:34:11] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:47914|anti_furry_9] -> UpstreamBridge has disconnected
+[03:34:11] [Netty Worker IO Thread #2/INFO]: [/[0:0:0:0:0:0:0:1%0]:47914|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:34:17] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40526]: Connected via websocket
+[03:34:17] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40526]: Origin header is null
+[03:34:18] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:40526]: Logged in as 'anti_furry_9'
+[03:34:18] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:40526|anti_furry_9] -> UpstreamBridge has connected
+[03:34:18] [Netty Worker IO Thread #3/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:40526] <-> ServerConnector [lobby] has connected
+[03:34:22] [Netty Worker IO Thread #3/INFO]: [anti_furry_9] disconnected with: Flying is not enabled on this server
+[03:34:22] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:40526|anti_furry_9] -> UpstreamBridge has disconnected
+[03:34:22] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:40526|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:34:30] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:56414]: Connected via websocket
+[03:34:30] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:56414]: Origin header is null
+[03:34:30] [Netty Worker IO Thread #0/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:56414]: Logged in as 'anti_furry_9'
+[03:34:30] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:56414|anti_furry_9] -> UpstreamBridge has connected
+[03:34:30] [Netty Worker IO Thread #0/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:56414] <-> ServerConnector [lobby] has connected
+[03:35:01] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:56414|anti_furry_9] -> UpstreamBridge has disconnected
+[03:35:01] [Netty Worker IO Thread #0/INFO]: [anti_furry_9] disconnected with: Proxy lost connection to server.
+[03:35:01] [Netty Worker IO Thread #0/INFO]: [/[0:0:0:0:0:0:0:1%0]:56414|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
+[03:56:55] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:42988]: Connected via websocket
+[03:56:55] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:42988]: Origin header is null
+[03:56:55] [Netty Worker IO Thread #3/INFO] [EaglercraftXBungee]: [/[0:0:0:0:0:0:0:1%0]:42988]: Logged in as 'anti_furry_9'
+[03:56:55] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:42988|anti_furry_9] -> UpstreamBridge has connected
+[03:56:55] [Netty Worker IO Thread #3/INFO]: [anti_furry_9|/[0:0:0:0:0:0:0:1%0]:42988] <-> ServerConnector [lobby] has connected
+[04:02:51] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:42988|anti_furry_9] -> UpstreamBridge has disconnected
+[04:02:51] [Netty Worker IO Thread #3/INFO]: [anti_furry_9] disconnected with: Proxy lost connection to server.
+[04:02:51] [Netty Worker IO Thread #3/INFO]: [/[0:0:0:0:0:0:0:1%0]:42988|anti_furry_9] <-> DownstreamBridge <-> [lobby] has disconnected
